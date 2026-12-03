@@ -5,8 +5,7 @@ I'm a software developer from Switzerland. I build full-stack web applications w
 **I'm open to new engineering roles.**
 
 [![Website](https://img.shields.io/badge/Website-1d4ed8?style=for-the-badge)](https://giorgio.jacomella.dev/en)
-[![CV](https://img.shields.io/badge/Download_CV-1d4ed8?style=for-the-badge)](https://giorgio.jacomella.dev/Giorgio-Jacomella-CV.pdf)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/giorgio-jacomella-095062231/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/giorgiojacomella/)
 [![Email](https://img.shields.io/badge/Email-334155?style=for-the-badge)](mailto:giorgio@jacomella.dev)
 
 ## About me

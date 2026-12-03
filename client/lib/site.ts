@@ -7,7 +7,7 @@ export const site = {
   url: "https://giorgio.jacomella.dev",
   email: "giorgio@jacomella.dev",
   github: "https://github.com/GiorgioJacomella",
-  linkedin: "https://www.linkedin.com/in/giorgio-jacomella-095062231/",
+  linkedin: "https://www.linkedin.com/in/giorgiojacomella/",
   // File in public/. The repo is public: keep the phone number out of it.
   cv: "/Giorgio-Jacomella-CV.pdf",
 };
