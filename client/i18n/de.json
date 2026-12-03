@@ -16,6 +16,7 @@
     "title": "Giorgio Jacomella: der Softwareentwickler für dein Projekt.",
     "text": "Ich entwickle Websites und Webanwendungen vom Frontend bis zum Backend und unterstütze Forschungsprojekte mit Datenanalyse.",
     "projects": "Projekte ansehen",
+    "cv": "Lebenslauf herunterladen",
     "moreProjects": "Alle Projekte ansehen",
     "contact": "Kontakt aufnehmen",
     "stack": "Technologien, mit denen ich arbeite",
@@ -25,8 +26,8 @@
   },
   "about": {
     "title": "Über mich",
-    "description": "Full-Stack-Entwickler bei Synprovis, Informatiker EFZ, Studium in Informatik und Mathematik an der Open University.",
-    "text": "Ich bin Informatiker mit eidgenössischem Fähigkeitszeugnis (EFZ) in der Fachrichtung Applikationsentwicklung. Bei Synprovis arbeite ich als Full-Stack-Entwickler im Team, das Improve 2 entwickelt, den Nachfolger der Qualitätsmanagement-Software Improve 1.",
+    "description": "Softwareentwickler bei Synprovis, Informatiker EFZ, Studium in Informatik und Mathematik an der Open University.",
+    "text": "Ich bin Giorgio Jacomella, Softwareentwickler aus der Schweiz mit eidgenössischem Fähigkeitszeugnis (Informatiker EFZ) in Applikationsentwicklung. Ich entwickle Full-Stack-Webanwendungen mit TypeScript, React und C#/.NET und analysiere Daten mit Python. Bei Synprovis arbeite ich im Team, das Improve 2 entwickelt, den Nachfolger der Qualitätsmanagement-Software Improve 1.",
     "skillsLabel": "Technologien & Fähigkeiten",
     "skills": [
       "Full-Stack",
@@ -36,9 +37,23 @@
       "UI/UX-Design"
     ],
     "studyTitle": "Studium",
-    "studyText": "Neben dem Beruf studiere ich an der Open University, Vollzeit und als Fernstudium, und arbeite auf meinen Bachelor of Science (Honours) in Computing & IT and Mathematics hin. Das Fernstudium lässt sich flexibel mit meiner Arbeit verbinden, so fliesst das Gelernte direkt in die Praxis. Die Mathematik gibt mir zudem ein solides Fundament für Datenanalyse und KI.",
+    "studyText": "Neben dem Beruf absolviere ich an der Open University im Vollzeit-Fernstudium einen Bachelor of Science (Honours) in Computing & IT und Mathematik. Das Gelernte fliesst direkt in die Praxis, und die Mathematik gibt mir ein solides Fundament für Datenanalyse und KI.",
+    "workTitle": "Berufserfahrung",
+    "workOpen": "Offen für neue Stellen in der Softwareentwicklung",
+    "jobs": [
+      {
+        "title": "Softwareentwickler, Synprovis",
+        "period": "August 2026 – heute",
+        "text": "Full-Stack-Entwicklung mit C#/.NET, MS SQL Server, React und TypeScript, in Teilzeit neben dem Studium."
+      },
+      {
+        "title": "Praktikant Softwareentwicklung, Synprovis",
+        "period": "August 2024 – Juli 2026",
+        "text": "Praktischer Teil meiner Lehre als Informatiker EFZ: Entwicklung mit React und TypeScript und Anbindung von Backend-APIs in einer produktiven Anwendung, dazu direkter Kundensupport."
+      }
+    ],
     "projectsTitle": "Weitere Projekte",
-    "projectsText": "Nebenbei arbeite ich an eigenen Projekten: von Datenanalysen an Hackathons über Redesigns für die öffentliche Hand bis zu Websites für Selbstständige.",
+    "projectsText": "Neben der Arbeit entwickle ich individuelle Websites, Full-Stack-Webanwendungen sowie Daten- und KI-Projekte. Ausserdem nehme ich an Hackathons teil.",
     "projectsCta": "Dein Projekt starten",
     "portraitAlt": "Porträt von Giorgio Jacomella",
     "workspaceAlt": "Laptop auf einem Tisch am Fenster"

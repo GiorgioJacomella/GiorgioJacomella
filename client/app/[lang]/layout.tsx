@@ -28,6 +28,8 @@ export async function generateMetadata(): Promise<Metadata> {
     authors: [{ name: site.name, url: site.url }],
     openGraph: { siteName: site.name, type: "website", locale: ogLocale[locale] },
     twitter: { card: "summary_large_image" },
+    // Lets Google show large image previews. Doesn't affect indexing.
+    robots: "max-image-preview:large",
   };
 }
 

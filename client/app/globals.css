@@ -25,10 +25,10 @@
   --animate-dropdown: dropdown 300ms ease-in-out forwards;
   --animate-marquee: marquee 30s linear infinite;
 
-  /* Track holds the list twice, so shifting by half loops seamlessly */
+  /* Two identical groups side by side, so shifting by one group loops seamlessly */
   @keyframes marquee {
     to {
-      transform: translateX(-50%);
+      transform: translateX(-100%);
     }
   }
 

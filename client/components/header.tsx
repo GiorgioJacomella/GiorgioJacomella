@@ -41,8 +41,10 @@ export function Header({ locale, labels }: { locale: Locale; labels: Dictionary[
     setMenuOpen(false);
     setProjectsOpen(false);
   };
-  const isActive = (href: string) => pathname === href || pathname.startsWith(`${href}/`);
   const base = `/${locale}`;
+  // Existing pages only: the 404 page is prerendered as /en/404 but hydrates on any URL, and both must match.
+  const isActive = (href: string) => pathname === href;
+  const inProjects = isActive(`${base}/projects`) || projects.some(({ slug }) => isActive(`${base}/projects/${slug}`));
 
   return (
     <header className="header-shadow sticky top-0 z-20 bg-white/90 backdrop-blur-sm dark:bg-slate-900/90">
@@ -67,7 +69,7 @@ export function Header({ locale, labels }: { locale: Locale; labels: Dictionary[
           {/* Desktop opens on hover/focus (CSS only); mobile uses the chevron button. */}
           <li className="group relative flex flex-col">
             <div className="flex items-center justify-between lg:h-full lg:items-stretch">
-              <Link href={`${base}/projects`} onClick={close} className={`${link} ${isActive(`${base}/projects`) ? active : ""}`}>
+              <Link href={`${base}/projects`} onClick={close} className={`${link} ${inProjects ? active : ""}`}>
                 {labels.projects}
                 <Chevron className="hidden lg:block lg:group-focus-within:rotate-180 lg:group-hover:rotate-180" />
               </Link>

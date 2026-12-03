@@ -9,6 +9,9 @@ export default async function NotFound() {
       <Link href={`/${locale}`} className="btn btn-primary">
         {dict.notFound.back}
       </Link>
+      <Link href={`/${locale}/projects`} className="btn btn-secondary">
+        {dict.home.projects}
+      </Link>
     </PageHeader>
   );
 }

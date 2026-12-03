@@ -41,8 +41,8 @@ app/
     contact/page.tsx      /en/contact
     impressum/, privacy/  legal pages, footer only, noindex
     not-found.tsx         translated 404 page
-    [...rest]/page.tsx    sends unknown URLs to that 404 page
-    opengraph-image.tsx   social preview per language, generated at build time
+    [...rest]/page.tsx    exports it as /en/404.html and /de/404.html
+    opengraph-image.tsx   social preview, generated at build time; each page folder has its own (design in lib/og.tsx)
   sitemap.ts, robots.ts   /sitemap.xml (all pages in both languages), /robots.txt
   icon.svg, favicon.ico   favicon (the logo; .ico = fallback for older browsers)
   apple-icon.tsx          iOS home-screen icon, generated at build time
@@ -78,7 +78,7 @@ What is already set up:
 - **Metadata:** each page has its own translated title (`Page · Giorgio Jacomella`) and description. `<html lang>` is `en` or `de-CH`.
 - **Sitemap and robots:** `/sitemap.xml` lists every page in both languages with its translations (not Impressum and privacy, those are `noindex`). `/robots.txt` points to it.
 - **Structured data:** JSON-LD for `WebSite` on the home page and `ProfilePage`/`Person` on the about page.
-- **Status codes:** unknown URLs return a real `404` with the translated not-found page (`not_found_handling: "404-page"` serves the nearest `404.html`). `/en/about/` redirects to `/en/about`.
+- **Status codes:** unknown URLs return a real `404` with the translated not-found page (`not_found_handling: "404-page"` serves the nearest `404.html`; the build copies the English one to the root for URLs without a language). `/en/about/` redirects to `/en/about`.
 
 When you add a page, create it under `app/[lang]/`, give it `generateMetadata` with `title`, `description` and `alternates: localeAlternates(locale, "/your-path")`, and add the path to `app/sitemap.ts`.
 

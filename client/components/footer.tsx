@@ -98,6 +98,13 @@ export async function Footer() {
               </li>
             ))}
             <li>
+              <a href={site.cv} download aria-label={dict.home.cv} title={dict.home.cv} className={link}>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} aria-hidden="true" className="size-4">
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8zm0 0v5h5M9 13h6M9 17h6" />
+                </svg>
+              </a>
+            </li>
+            <li>
               <Link href={`/${locale}/contact`} aria-label={dict.nav.contact} className={link}>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} aria-hidden="true" className="size-4">
                   <rect x="3" y="5" width="18" height="14" rx="2" />

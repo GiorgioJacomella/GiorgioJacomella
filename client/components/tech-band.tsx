@@ -8,31 +8,34 @@ export function TechBand({ label, rows }: { label: string; rows: Item[][] }) {
       <p className="mb-6 text-center text-xs font-semibold tracking-widest uppercase">{label}</p>
       <div className="flex flex-col gap-4">
         {rows.map((items, row) => {
-          // The list renders twice so the -50% keyframe loops seamlessly, four times when short so half still fills wide screens.
-          // ponytail: "short" assumes ~200px per item, raise the threshold if gaps show on very wide screens.
-          const copies = items.length < 8 ? 4 : 2;
+          // Short rows repeat so the items stay close together on wide screens.
+          const repeats = Math.ceil(20 / items.length);
           return (
-            <div key={row} className="overflow-hidden mask-x-from-85% motion-reduce:mask-none">
-              {/* Copies are hidden from assistive tech and when motion is reduced. */}
-              <ul
-                className={`flex w-max animate-marquee motion-reduce:w-auto motion-reduce:animate-none motion-reduce:flex-wrap motion-reduce:justify-center ${row % 2 ? "[animation-direction:reverse]" : ""}`}
-                // Duration scales with the items in one half of the track, so every row moves at the same speed.
-                style={{ animationDuration: `${(items.length * copies) / 2 * 5}s` }}
-              >
-                {Array.from({ length: copies }, (_, copy) =>
-                  items.map(({ name, logo }) => (
-                    <li
-                      key={`${copy}-${name}`}
-                      aria-hidden={copy > 0 || undefined}
-                      className={`flex items-center gap-3 px-6 py-2 font-heading font-semibold text-slate-400 dark:text-slate-500 ${copy ? "motion-reduce:hidden" : ""}`}
-                    >
-                      {/* Mask paints any logo in the text color, so all stay the same grey in both themes */}
-                      {logo && <span className="size-8 bg-current" style={{ mask: `url(/logos/${logo}.svg) center / contain no-repeat` }} />}
-                      {name}
-                    </li>
-                  )),
-                )}
-              </ul>
+            <div key={row} className="flex overflow-hidden mask-x-from-85% motion-reduce:mask-none">
+              {/* Two identical groups, each at least as wide as the screen, both moving by one group width: no gap at any size. */}
+              {[0, 1].map((group) => (
+                <ul
+                  key={group}
+                  aria-hidden={group > 0 || undefined}
+                  className={`flex min-w-full shrink-0 animate-marquee justify-around motion-reduce:w-full motion-reduce:animate-none motion-reduce:flex-wrap motion-reduce:justify-center ${row % 2 ? "[animation-direction:reverse]" : ""} ${group ? "motion-reduce:hidden" : ""}`}
+                  // Duration scales with the number of items, so every row moves at about the same speed.
+                  style={{ animationDuration: `${items.length * repeats * 5}s` }}
+                >
+                  {Array.from({ length: repeats }, (_, copy) =>
+                    items.map(({ name, logo }) => (
+                      <li
+                        key={`${copy}-${name}`}
+                        aria-hidden={copy > 0 || undefined}
+                        className={`flex shrink-0 items-center gap-3 px-6 py-2 font-heading font-semibold whitespace-nowrap text-slate-400 dark:text-slate-500 ${copy ? "motion-reduce:hidden" : ""}`}
+                      >
+                        {/* Mask paints any logo in the text color, so all stay the same grey in both themes */}
+                        {logo && <span className="size-8 bg-current" style={{ mask: `url(/logos/${logo}.svg) center / contain no-repeat` }} />}
+                        {name}
+                      </li>
+                    )),
+                  )}
+                </ul>
+              ))}
             </div>
           );
         })}

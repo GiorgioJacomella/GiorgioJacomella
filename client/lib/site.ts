@@ -8,6 +8,8 @@ export const site = {
   email: "giorgio@jacomella.dev",
   github: "https://github.com/GiorgioJacomella",
   linkedin: "https://www.linkedin.com/in/giorgio-jacomella-095062231/",
+  // File in public/. The repo is public: keep the phone number out of it.
+  cv: "/Giorgio-Jacomella-CV.pdf",
 };
 
 export const tags = ["AI", "Web Development", "Full-Stack", "Front-End", "Data Science", "Research", "Hackathon"] as const;
@@ -72,6 +74,7 @@ type Project = {
   // Path under public/. Card and page header crop it, so keep the subject centered.
   image: string;
   stack: { name: string; logo?: string; href?: string }[];
+  // Public pages only: private repos show visitors a 404.
   links: { href: string; label: Record<Locale, string> }[];
   title: Record<Locale, string>;
   summary: Record<Locale, string>;
@@ -87,7 +90,6 @@ export const projects: Project[] = [
     stack: [tech.nextjs, tech.react, tech.typescript, tech.python, tech.openrouter, tech.upstash, tech.vercel],
     links: [
       { href: "https://investment-analytics-website.vercel.app/", label: { en: "Live demo", de: "Live-Demo" } },
-      { href: "https://github.com/GiorgioJacomella/InvestmentAnalyticsWebsite", label: { en: "GitHub", de: "GitHub" } },
     ],
     title: { en: "Investment Analyst", de: "Investment Analyst" },
     summary: {

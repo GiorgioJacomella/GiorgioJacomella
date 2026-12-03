@@ -1,34 +1,50 @@
 # 👋 Hi, I'm Giorgio Jacomella
 
-I'm a software engineer from Switzerland, working on **front-end and full-stack web development** and **data-driven research projects**.
+I'm a software developer from Switzerland. I build full-stack web applications with **TypeScript, React and C#/.NET**, and analyse data with **Python**.
 
-- 💼 **Full-stack developer** at **Synprovis**, in the team building **Improve 2**, the successor to the quality management software Improve 1
-- 🎓 **Informatiker EFZ**, Swiss federal diploma in application development
-- 📚 Studying towards a **BSc (Honours) in Computing & IT and Mathematics** at **The Open University**, full-time and remote
-- 🧪 Side projects: data analytics, automation, web design and full-stack web development
+**I'm open to new engineering roles.**
 
-## 🛠️ Technologies & skills
+[![Website](https://img.shields.io/badge/Website-1d4ed8?style=for-the-badge)](https://giorgio.jacomella.dev/en)
+[![CV](https://img.shields.io/badge/Download_CV-1d4ed8?style=for-the-badge)](https://giorgio.jacomella.dev/Giorgio-Jacomella-CV.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/giorgio-jacomella-095062231/)
+[![Email](https://img.shields.io/badge/Email-334155?style=for-the-badge)](mailto:giorgio@jacomella.dev)
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![C# / .NET](https://img.shields.io/badge/C%23%20%2F%20.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![OpenRouter](https://img.shields.io/badge/OpenRouter-6566F1?style=for-the-badge&logo=openrouter&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![QuantConnect](https://img.shields.io/badge/QuantConnect-F5AE29?style=for-the-badge&logo=quantconnect&logoColor=white)
+## About me
 
-![Full-Stack](https://img.shields.io/badge/Full--Stack-555555?style=flat-square)
-![AI Integration](https://img.shields.io/badge/AI%20Integration-555555?style=flat-square)
-![Data Analytics](https://img.shields.io/badge/Data%20Analytics-555555?style=flat-square)
-![Research](https://img.shields.io/badge/Research-555555?style=flat-square)
-![UI/UX Design](https://img.shields.io/badge/UI%2FUX%20Design-555555?style=flat-square)
+- 💼 **Work:** I'm a software developer at Synprovis, in the team building Improve 2, the successor to the quality management software Improve 1.
+- 🎓 **Studies:** I'm studying for a BSc (Honours) in Computing & IT and Mathematics at The Open University, full-time and remotely.
+- 📜 **Diploma:** I hold the Swiss federal diploma in application development (Informatiker EFZ).
 
-## 🤝 Ready to Collaborate?
-Let's work together to bring your ideas to life.  
-[![Email](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:giorgio@jacomella.dev)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/giorgio-jacomella-095062231/)
-[![Website](https://img.shields.io/badge/-giorgio.jacomella.dev-4CAF50?style=flat&logo=world&logoColor=white)](https://giorgio.jacomella.dev/)
+## Projects
+
+| Project | What it does | Built with | Links |
+| --- | --- | --- | --- |
+| **Investment Analyst** | Backtests investment strategies and checks with statistics whether they really beat buy-and-hold. An AI assistant turns ideas into strategy code. | Next.js, TypeScript, Python, OpenRouter | [Demo](https://investment-analytics-website.vercel.app/) · [Details](https://giorgio.jacomella.dev/en/projects/investment-analyst) |
+| **Canton of Schwyz online services** | Redesign of a public services portal with an AI assistant, built in a team at the Zentral Hack 2026. | Next.js, TypeScript, OpenRouter | [Demo](https://kantonschwyzonlineschalter.vercel.app/) · [Code](https://github.com/GiorgioJacomella/kantonschwyz-onlineschalter) · [Details](https://giorgio.jacomella.dev/en/projects/kanton-schwyz-onlineschalter) |
+| **EV charging pricing analytics** | Data analysis for Energie 360° at the Energy Data Hackdays 2026, to support charging prices per site. | Python, Jupyter, pandas, Plotly | [Details](https://giorgio.jacomella.dev/en/projects/ev-charging-pricing-analytics) |
+
+## Technologies
+
+**Front end**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
+
+**Back end, databases and hosting**
+
+![C# / .NET](https://img.shields.io/badge/C%23%20%2F%20.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![MS SQL Server](https://img.shields.io/badge/MS_SQL_Server-CC2927?style=flat-square)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+**Data and AI**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![QuantConnect](https://img.shields.io/badge/QuantConnect-F5AE29?style=flat-square&logo=quantconnect&logoColor=white)
+![RenkuLab](https://img.shields.io/badge/RenkuLab-006E58?style=flat-square)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-6566F1?style=flat-square&logo=openrouter&logoColor=white)

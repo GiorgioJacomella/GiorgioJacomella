@@ -16,6 +16,7 @@
     "title": "Giorgio Jacomella: the developer for your project.",
     "text": "I build websites and web apps from front end to back end, and support research projects with data analysis.",
     "projects": "See projects",
+    "cv": "Download CV",
     "moreProjects": "View all projects",
     "contact": "Get in touch",
     "stack": "Technologies I work with",
@@ -25,8 +26,8 @@
   },
   "about": {
     "title": "About me",
-    "description": "Full-stack developer at Synprovis, Informatiker EFZ, studying Computing & IT and Mathematics at The Open University.",
-    "text": "I'm a developer from Switzerland with a federal diploma in application development (Informatiker EFZ). At Synprovis, I work as a full-stack developer in the team building Improve 2, the successor to the quality management software Improve 1.",
+    "description": "Software developer at Synprovis, Informatiker EFZ, studying Computing & IT and Mathematics at The Open University.",
+    "text": "I'm Giorgio Jacomella, a software developer from Switzerland with a federal diploma in application development (Informatiker EFZ). I build full-stack web applications with TypeScript, React and C#/.NET, and analyse data with Python. At Synprovis, I work in the team building Improve 2, the successor to the quality management software Improve 1.",
     "skillsLabel": "Technologies & skills",
     "skills": [
       "Full-Stack",
@@ -36,9 +37,23 @@
       "UI/UX Design"
     ],
     "studyTitle": "Studies",
-    "studyText": "Alongside my job, I study at The Open University, full-time and remotely, working towards a BSc (Honours) in Computing & IT and Mathematics. Studying remotely lets me combine university with work, so what I learn goes straight into practice. Mathematics also gives me a solid foundation for data analysis and AI.",
+    "studyText": "Alongside my job, I'm studying full-time and remotely for a BSc (Honours) in Computing & IT and Mathematics at The Open University. What I learn goes straight into practice, and mathematics gives me a solid foundation for data analysis and AI.",
+    "workTitle": "Work experience",
+    "workOpen": "Open to new engineering roles",
+    "jobs": [
+      {
+        "title": "Software Developer, Synprovis",
+        "period": "August 2026 – present",
+        "text": "Full-stack development with C#/.NET, MS SQL Server, React and TypeScript, part-time alongside my studies."
+      },
+      {
+        "title": "Software Development Intern, Synprovis",
+        "period": "August 2024 – July 2026",
+        "text": "Practical part of my Informatiker EFZ apprenticeship: React and TypeScript development and backend API integration in a production application, plus direct client support."
+      }
+    ],
     "projectsTitle": "More projects",
-    "projectsText": "On the side, I work on projects of my own: from data analysis at hackathons to public-sector redesigns and websites for the self-employed.",
+    "projectsText": "Outside work I build custom websites, full-stack web apps, and data and AI projects. I also take part in hackathons.",
     "projectsCta": "Start your project",
     "portraitAlt": "Portrait of Giorgio Jacomella",
     "workspaceAlt": "Laptop on a desk by the window"
